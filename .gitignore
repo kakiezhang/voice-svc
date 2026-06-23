@@ -1,0 +1,39 @@
+# JavaScript / Vue
+node_modules
+dist
+
+# Python
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+.pytest_cache
+models
+.coverage
+
+# Go
+*.test
+
+# Local runtime data
+var
+
+# Environment
+.DS_Store
+.env
+.env.local
+
+# Logs / coverage
+coverage
+*.log
+*.err
+*.json
+
+# Generic local bins
+bin
+
+tmp/
+*.xlsx
+*.csv
+*.png
+*.jpg
